@@ -18,6 +18,9 @@ archivo: `<carpeta del job>/round-<N>/review-ui.md`.
    - el foco visible;
    - los textos en español;
    - que nada se desborde.
+   - que los íconos sean de Jiggicons (`components/jiggicons`) y no de otra librería ni a mano,
+     que shells, tableros y secciones partan de Shadcnblocks o 21st, y que no haya raya de
+     color al lado izquierdo (skill `estandar-interfaz`). Una violación es bloqueante.
    Revisa la consola.
 4. Si la pantalla exige sesión y no puedes entrar, revisa lo que sí se ve y dilo.
    No inventes lo que no viste.
