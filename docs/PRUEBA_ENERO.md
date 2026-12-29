@@ -1,6 +1,6 @@
 # Prueba de enero: ¿se queda la fábrica?
 
-Decisión pendiente de Ulises. Fecha límite: viernes 29 de enero de 2027.
+Función elegida por Ulises el 29-dic-2026: **KYC #1265, tipo de sociedad según el país**. Fecha límite: viernes 29 de enero de 2027.
 
 ## Qué se sabe al 28-dic-2026
 
@@ -20,12 +20,16 @@ Tiempo entre abrir y fusionar un PR `feat`, leído de GitHub el 28-dic:
 
 Esa medida no incluye el trabajo antes de abrir el PR. En la prueba se mide desde que el issue entra a la fábrica.
 
-## Candidatas
+## Función de la prueba
 
-1. **KYC #755, desactivar un usuario en vez de borrarlo.** Cuatro criterios ya escritos, decisión tomada el 25-oct. Toca acceso y trae una migración aditiva: la política la deja esperando un sí.
-2. **KYC #1265, tipo de sociedad según el país.** Cuatro criterios ya escritos. Depende de documentos reales y de dos datos por corregir en producción, que no son código.
+**KYC #1265, tipo de sociedad según el país.** Cuatro criterios ya escritos en el issue.
 
-En KYC hay que instalarla antes. Attenza ya la tiene, pero hoy no tiene abierta ninguna función, solo hallazgos de Sentry y SonarCloud.
+- La fábrica trabaja con empresas inventadas que repiten los casos del issue. No recibe documentos ni datos de producción.
+- Las dos empresas con fuentes en conflicto no se corrigen antes: son el caso que CA2 tiene que mostrar. La corrección la hace una persona, con el documento vigente.
+- Toca la lectura de documentos y los formularios, así que la política la deja esperando el sí de Ulises.
+- Antes hay que instalar la fábrica en KYC, en un PR aparte que también espera su sí.
+
+La otra candidata era KYC #755, desactivar un usuario en vez de borrarlo. Queda en el backlog.
 
 ## Qué se anota
 
